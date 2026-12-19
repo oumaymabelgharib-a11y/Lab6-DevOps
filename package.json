@@ -1,0 +1,14 @@
+{
+  "name": "ci-testing-lab",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/calculator.js",
+  "scripts": {
+    "test": "jest --runInBand --verbose",
+    "test:coverage": "npm test -- --coverage"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2",
+    "jest-junit": "^17.0.0"
+  }
+}
